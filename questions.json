@@ -1,0 +1,194 @@
+{
+  "heading": "Nouns",
+  "topics": [
+    {
+      "heading": "Nouns",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Common nouns are classified into two categories:",
+    "options": ["Concrete noun and Countable noun", "Abstract noun and Concrete noun", "Proper noun and Collective noun", "None of the above"],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Read the given words and state their kind:<br> Flock, Constellation, Pride, Library.",
+    "options": ["Concrete Noun", "Abstract Noun", "Collective Noun", "Proper Noun"],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Read the given words and state their kind:<br> Delight, unity, integrity, brilliance.",
+    "options": ["Countable Noun", "Common Noun", "Proper Noun", "Abstract Noun"],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": "Show your understanding of the kinds of nouns by identifying the highlighted words:<br> '<b>Einstein</b> revolutionised our understanding of the universe with his theory of relativity.'",
+    "options": ["Common Noun", "Proper Noun", "Concrete Noun", "Countable Noun"],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Show your understanding of the kinds of nouns by identifying the highlighted words:<br> 'The old library housed a vast collection of rare <b>books</b>.'",
+    "options": ["Uncountable Noun", "Proper Noun", "Common Noun", "Collective Noun"],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Read the given sentences and find the incorrect sentence: ",
+    "options": [
+      "Collective nouns refer to groups of people, animals, or things as a single entity.",
+      "Proper nouns refer to specific, unique entities, and their first letter is always capitalised.",
+      "Abstract nouns represent tangible objects that can be perceived through the senses.",
+      "Concrete nouns are typically perceived through the senses and represent tangible objects."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Show your understanding of the kinds of nouns by identifying the highlighted words:<br> 'A <b>loaf</b> of bread was getting stale in the fridge.'",
+    "options": ["Collective noun", "Abstract noun", "Common noun", "Proper Noun"],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Which of the following is a concrete noun?",
+    "options": ["Honesty", "Happiness", "Table", "Freedom"],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Show your understanding of the kinds of nouns by identifying the highlighted words:<br> 'My friends in the class took part in games and sports with <b>sincerity</b>.'",
+    "options": ["Abstract noun", "Proper noun", "Collective noun", "Countable noun"],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Show your understanding of the kinds of nouns by identifying the highlighted words:<br> 'The kiwi, a small <b>bird</b>, lays enormous eggs that are the largest eggs of any living species relative to its size.'",
+    "options": ["Collective noun", "Abstract noun", "Common noun", "Proper Noun"],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Which of the following is a proper noun?",
+    "options": ["Teacher", "School", "London", "Book"],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Which sentence doesn't contain an abstract noun?",
+    "options": [
+      "The painting depicted a landscape.",
+      "Their laughter filled the room with joy.",
+      "His honesty earned him the trust of his colleagues.",
+      "She felt a sense of pride after completing the marathon."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Which sentence contains a common noun?",
+    "options": [
+      "Alice visited Paris.",
+      "The Eiffel Tower is a famous landmark.",
+      "She read 'Romeo and Juliet' for literature.",
+      "I enjoy eating Granny Smith apples."
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": "Read the given sentences and find the correct sentence:",
+    "options": [
+      "Uncountable nouns cannot be counted individually.",
+      "Uncountable nouns represent tangible objects.",
+      "Countable nouns represent substances or concepts."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Which sentence contains a concrete noun?",
+    "options": [
+      "Freedom is a fundamental right.",
+      "Happiness is found in the little moments of joy that brighten our days.",
+      "The old oak tree provided shade on hot summer days.",
+      "Her courage inspired others to speak out against injustice."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "Show your understanding of kinds of nouns by identifying the highlighted words:<br> 'Visiting <b>Venice</b> was a dream come true for <b>Sarah</b>, who had always been captivated by its beauty.'",
+    "options": ["Uncountable Noun", "Proper Noun", "Common Noun", "Collective Noun"],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Which of the following is an uncountable noun?",
+    "options": ["Chair", "Knowledge", "Bird", "Flower"],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Show your understanding of kinds of nouns by identifying the highlighted words:<br> 'She found comfort in the <b>silence</b> of the <b>forest</b>, where nature surrounded her.'",
+    "options": [
+      "Silence: Abstract noun; Forest: common noun",
+      "Silence: Collective noun; Forest: Proper noun",
+      "Silence: Countable noun; Forest: common noun",
+      "Silence: Abstract noun; Forest: Proper noun"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Show your understanding of kinds of nouns by identifying the highlighted words:<br> 'A <b>team</b> of researchers collaborated on a groundbreaking study that challenged conventional <b>wisdom</b>.'",
+    "options": [
+      "Team: Collective noun; wisdom: Common noun",
+      "Team: Collective noun; wisdom: Abstract noun",
+      "Team: Proper noun; wisdom: Common noun",
+      "Team: Uncountable; wisdom: Concrete noun"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Show your understanding of kinds of nouns by identifying the highlighted words:<br> '<b>Apple</b> recently launched its latest <b>product</b>, garnering attention from tech enthusiasts worldwide.'",
+    "options": [
+      "Apple: Proper Noun, Product: Common Noun",
+      "Apple: Common Noun, Product: Proper Noun",
+      "Apple: Countable Noun, Product: Uncountable Noun",
+      "Apple: Concrete Noun, Product: Common Noun"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word 'longevity' mean?",
+    "options": ["A short time or moment", "Long duration of life or existence", "A period of rest or sleep"],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the word 'tribute' mean?",
+    "options": ["A gift or act showing respect or admiration", "A punishment for bad behaviour", "A plan for the future"],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "Which sentence uses 'compiling' correctly?",
+    "options": [
+      "She is compiling recipes for her new cookbook.",
+      "She is compiling a picture on the wall.",
+      "She is compiling a race to win a prize."
+    ],
+    "answer": 0
+  }
+]
+
+
+
+    }
+  ]
+}
